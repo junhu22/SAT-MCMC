@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Amplitude-Dependent Bayesian Operational Modal Analysis for tall buildings under typhoon excitation: Field evidence and identifiability limits"
+message: "If you use this software or anonymised modal dataset, please cite the accompanying MSSP article."
+type: software
+authors:
+  - family-names: Hu
+    given-names: Jun
+    email: junhu22@whut.edu.cn
+    affiliation: Wuhan University of Technology
+  - family-names: Lam
+    given-names: Heung-fai
+    affiliation: City University of Hong Kong
+repository-code: "https://github.com/junhu22/SAT-MCMC"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Hu
+      given-names: Jun
+    - family-names: Lam
+      given-names: Heung-fai
+  title: "Amplitude-Dependent Bayesian Operational Modal Analysis for tall buildings under typhoon excitation: Field evidence and identifiability limits"
+  journal: "Mechanical Systems and Signal Processing"
+  volume: 263
+  year: 2027
+  pages: "115163"
+  doi: "10.1016/j.ymssp.2026.115163"
